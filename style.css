@@ -1,0 +1,165 @@
+:root {
+  --secondary: rgb(100, 100, 100);
+  --danger: rgb(220, 50, 50);
+  --green: green;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgb(15, 23, 42);
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #f8fafc;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  background-color: rgb(51, 67, 103);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+
+input,
+select {
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 15px;
+}
+
+
+button {
+  cursor: pointer;
+  border: none;
+
+  border-radius: 8px;
+  font-weight: bold;
+  padding: 10px;
+  font-size: 16px;
+  transition: 0.25s ease;
+}
+
+.btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+  align-items: center;
+  justify-content: center;
+
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+#message {
+  font-size: large;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 15px;
+}
+
+.student-card {
+  margin-top: 20px;
+
+  padding: 20px;
+  padding-top: 1px;
+
+  border-radius: 18px;
+
+  background: #0f172a;
+
+  border: 1px solid rgba(255, 255, 255, 0.06);
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.25);
+
+  position: relative;
+  left: 0;
+  opacity: 1;
+  overflow: hidden;
+}
+
+.student-card:hover {
+  transform: translateY(-5px);
+}
+
+
+.hidden {
+  display: none;
+}
+
+#studentCount {
+  color: aquamarine;
+}
+
+.btn-outline {
+  background: white;
+  border: 2px solid;
+
+}
+
+.btn-outline-green {
+  border-color: var(--green);
+  color: var(--green);
+}
+
+.btn-outline-green:hover {
+  background: var(--green);
+  color: white;
+}
+
+.btn-outline-danger {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.btn-outline-danger:hover {
+  background: var(--danger);
+  color: white;
+}
+
+.btn-glow {
+  background: rgb(255, 254, 251);
+  color: rgb(5, 5, 5);
+
+
+}
+
+.glow-purple:hover {
+  box-shadow: 0 0 10px rgb(0, 200, 100), 0 0 30px rgb(0, 200, 100);
+  background: #8e44ad;
+  color: white;
+}
+
+.formInput {
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 1px solid black;
+  border-radius: 12px;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(30, 41, 59);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}

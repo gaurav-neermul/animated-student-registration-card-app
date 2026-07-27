@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animated Student Registration Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>Animated Student Registration Card</h1>
+    <div class="formInput">
+      <form id="studentForm">
+        <input type="text" id="name" placeholder="Enter student name">
+        <input type="number" id="age" placeholder="Enter age">
+
+        <select id="course">
+          <option value="">Select course</option>
+          <option value="HTML">HTML</option>
+          <option value="CSS">CSS</option>
+          <option value="JavaScript">JavaScript</option>
+        </select>
+
+        <select id="color">
+          <option value="">Select favorite color</option>
+          <option value="lightblue">Light Blue</option>
+          <option value="lightgreen">Light Green</option>
+          <option value="lightpink">Light Pink</option>
+          <option value="lightyellow">Light Yellow</option>
+        </select>
+    
+    <div class="btns">
+      <button type="submit" class="btn-outline btn-outline-green">Register Student</button>
+      <button type="button" id="clearBtn" class="btn-glow glow-purple">Clear Form</button>
+      <button type="button" id="resetBtn" class="btn-outline btn-outline-danger">Reset Card</button>
+    </div>
+    </form>
+    </div>
+    
+
+    <p id="message"></p>
+    <p id="studentCount">Registered Students: 0</p>
+
+    <div id="studentCard" class="student-card hidden">
+      <h2 id="cardName">Student Name</h2>
+      <p id="cardAge">Age: </p>
+      <p id="cardCourse">Course: </p>
+      <p id="cardColor">Favorite Color: </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
