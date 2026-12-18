@@ -4,7 +4,7 @@ A beginner-friendly web application built with **HTML, CSS, and JavaScript** tha
 
 This project demonstrates fundamental JavaScript concepts such as **DOM manipulation, event handling, form validation, arrays, objects, functions, and CSS animations**.
 
-🔗 **Live Demo:** https://gaurav-wb.github.io/Animated-Student-Registration-Card-App/
+🔗 **Live Demo:** https://gaurav-neermul.github.io/animated-student-registration-card-app/
 ---
 
 ## 📸 Preview
@@ -138,7 +138,7 @@ This project is licensed under the MIT License.
 
 **Gaurav Neermul**
 
-- GitHub: https://github.com/gaurav-wb
+- GitHub: https://github.com/gaurav-neermul
 - LinkedIn: https://linkedin.com/in/gaurav-neermul-ng
 
 ---
